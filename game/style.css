@@ -1,0 +1,44 @@
+/* Cinder Cup Karting page shell: the game itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #17100d;
+  color: #f3e7d7;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  background:
+    radial-gradient(1100px 520px at 50% -10%, #4a2417 0%, rgba(74, 36, 23, 0) 60%),
+    radial-gradient(800px 500px at 85% 110%, #33200f 0%, rgba(51, 32, 15, 0) 55%),
+    #17100d;
+}
+#game {
+  width: min(1280px, 100%);
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border-radius: 14px;
+  border: 3px solid #5a3421;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 0 6px rgba(255, 122, 40, 0.08);
+  background: #241611;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback {
+  margin: 0;
+  max-width: 900px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #c9ab8d;
+}
